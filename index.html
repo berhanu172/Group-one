@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Group One</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="page">
+    <figure class="photo">
+      <img id="photo" src="IS%20group%20one.png" alt="IS Group One - Information Science">
+    </figure>
+
+    <section class="panel">
+      <h1>Group One</h1>
+      <p class="sub">Press play to hear our sounds.</p>
+
+      <div class="track" data-src="sound1.m4a">
+        <span class="name">Sound 1</span>
+        <div class="player">
+          <button type="button" class="playBtn" aria-label="Play Sound 1">Play</button>
+          <input class="seek" type="range" min="0" max="100" value="0" aria-label="Seek Sound 1">
+          <span class="time">0:00</span>
+        </div>
+        <p class="msg" hidden>Audio file not found.</p>
+      </div>
+
+      <div class="track" data-src="sound2.aac">
+        <span class="name">Sound 2</span>
+        <div class="player">
+          <button type="button" class="playBtn" aria-label="Play Sound 2">Play</button>
+          <input class="seek" type="range" min="0" max="100" value="0" aria-label="Seek Sound 2">
+          <span class="time">0:00</span>
+        </div>
+        <p class="msg" hidden>Audio file not found.</p>
+      </div>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
